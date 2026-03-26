@@ -1,0 +1,12 @@
+# Install all dependencies with:
+# pip install -r requirements.txt
+
+groq                    # Free AI API (primary)
+google-generativeai     # Gemini free API (backup)
+ollama                  # Local AI (no internet needed)
+python-dotenv           # Loads your .env file safely
+requests                # HTTP requests (used in later lessons)
+langchain               # AI pipelines (used in Lesson 3 — RAG)
+langchain-community     # LangChain community tools
+chromadb                # Vector database (used in Lesson 3 — RAG)
+sentence-transformers   # Free embeddings (used in Lesson 3 — RAG)
